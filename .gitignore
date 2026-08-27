@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Runtime config (contains password hash)
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Built installers (published via GitHub Releases)
+installer/output/
+installer/SafeLock.exe
