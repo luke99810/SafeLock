@@ -1,3 +1,5 @@
+[English](README.md) | [中文](README.zh.md)
+
 # SafeLock — Non-Disruptive Screen Lock for Windows
 
 > Conceal the display and suppress all input while background processes keep running.
